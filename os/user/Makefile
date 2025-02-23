@@ -14,7 +14,7 @@ all: $(BIN_DIR) initproc xec user_shell time
 # 创建bin目录的规则
 $(BIN_DIR):
 	mkdir -p $@
-	
+
 write: write.c $(LIB)/*.c
 	${CC} ${CFLAGS} $(INCLUDE) -T user.ld $^ -o bin/write 
 
